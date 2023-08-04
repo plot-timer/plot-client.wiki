@@ -11,6 +11,7 @@ PLOT_SERVER="http://ec2-3-35-44-220.ap-northeast-2.compute.amazonaws.com:8080" #
 ```
 npm install
 ```
+또는
 ```
 yarn install
 ```
@@ -18,6 +19,7 @@ yarn install
 ```
 npm run dev
 ```
+또는
 ```
 yarn dev
 ```
